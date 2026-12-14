@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-manufacture-reporting"
+version = "20.0.20261214.0"
+dependencies = [
+    "odoo-addon-mrp_bom_matrix_report==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]

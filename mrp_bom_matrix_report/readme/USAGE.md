@@ -1,1 +1,1 @@
-- Go to *Manufacturing \> Reporting \> BOM Matrix*.
+- Go to *Manufacturing \> Reporting \> BoM Matrix*.

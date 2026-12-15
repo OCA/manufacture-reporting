@@ -19,7 +19,6 @@ class MrpBomMatrixReport(models.Model):
     parent_category_id = fields.Many2one(
         comodel_name="product.category",
         string="Parent Product Category",
-        store=True,
         readonly=True,
     )
     count_parent_usage = fields.Integer(string="# Uses in Parent", readonly=True)
@@ -40,7 +39,7 @@ class MrpBomMatrixReport(models.Model):
     @api.model
     def _from(self):
         # In this part we search recursively for the top parent product for
-        # all the BOMs where the component is used.
+        # all the BoMs where the component is used.
         from_str = """
             FROM mrp_bom_line as l
             INNER JOIN mrp_bom p
@@ -99,7 +98,7 @@ class MrpBomMatrixReport(models.Model):
         return where_str
 
     @property
-    def _table_sql(self):
+    def _table_sql(self) -> SQL:
         return SQL(
             "(%s %s %s %s)",
             SQL(self._select()),

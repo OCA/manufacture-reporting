@@ -3,7 +3,7 @@
    :alt: Odoo Community Association
 
 =====================
-MRP BOM Matrix Report
+MRP BoM Matrix Report
 =====================
 
 .. 
@@ -50,7 +50,7 @@ out of it.
 Usage
 =====
 
-- Go to *Manufacturing > Reporting > BOM Matrix*.
+- Go to *Manufacturing > Reporting > BoM Matrix*.
 
 Bug Tracker
 ===========

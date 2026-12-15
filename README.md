@@ -22,7 +22,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[mrp_bom_matrix_report](mrp_bom_matrix_report/) | 20.0.1.0.0 |  | MRP BOM Matrix Report
+[mrp_bom_matrix_report](mrp_bom_matrix_report/) | 20.0.1.1.0 |  | MRP BoM Matrix Report
 
 [//]: # (end addons)
 

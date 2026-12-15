@@ -26,7 +26,7 @@ msgid ""
 "   :alt: Odoo Community Association\n"
 "\n"
 "=====================\n"
-"MRP BOM Matrix Report\n"
+"MRP BoM Matrix Report\n"
 "=====================\n"
 "\n"
 ".. \n"
@@ -73,7 +73,7 @@ msgid ""
 "Usage\n"
 "=====\n"
 "\n"
-"- Go to *Manufacturing > Reporting > BOM Matrix*.\n"
+"- Go to *Manufacturing > Reporting > BoM Matrix*.\n"
 "\n"
 "Bug Tracker\n"
 "===========\n"
@@ -124,7 +124,7 @@ msgstr ""
 #. module: mrp_bom_matrix_report
 #: model:ir.actions.act_window,name:mrp_bom_matrix_report.action_mrp_bom_matrix_report
 #: model:ir.ui.menu,name:mrp_bom_matrix_report.menu_mrp_bom_matrix_report
-msgid "BOM Matrix"
+msgid "BoM Matrix"
 msgstr ""
 
 #. module: mrp_bom_matrix_report
@@ -143,14 +143,11 @@ msgid "ID"
 msgstr ""
 
 #. module: mrp_bom_matrix_report
+#: model:ir.model,name:mrp_bom_matrix_report.model_mrp_bom_matrix_report
 #: model:ir.module.module,shortdesc:base.module_mrp_bom_matrix_report
 #: model_terms:ir.ui.view,arch_db:mrp_bom_matrix_report.mrp_bom_matrix_report__form_view
 #: model_terms:ir.ui.view,arch_db:mrp_bom_matrix_report.mrp_bom_matrix_report_pivot
-msgid "MRP BOM Matrix Report"
-msgstr ""
-
-#. module: mrp_bom_matrix_report
-#: model:ir.model,name:mrp_bom_matrix_report.model_mrp_bom_matrix_report
+#: model_terms:ir.ui.view,arch_db:mrp_bom_matrix_report.mrp_bom_matrix_report_tree_view
 msgid "MRP BoM Matrix Report"
 msgstr ""
 
@@ -166,5 +163,5 @@ msgstr ""
 
 #. module: mrp_bom_matrix_report
 #: model_terms:ir.ui.view,arch_db:mrp_bom_matrix_report.mrp_bom_matrix_report_search_view
-msgid "Report MRP BOM Matrix"
+msgid "Report MRP BoM Matrix"
 msgstr ""
